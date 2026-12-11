@@ -1,16 +1,51 @@
-## Hi there 👋
+<p align="center">
+  <img src="./BANNER.jpg" alt="KERLIX — Open Source, Cybersecurity & DevOps" width="100%" />
+</p>
 
-<!--
-**KerlixOS/KerlixOS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p align="center">
+  <img src="./typing-svg.svg" alt="Kerlix — Open Source, Cybersecurity & DevOps" />
+</p>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://x.com/kerlixos">
+    <img src="https://img.shields.io/badge/X-@kerlixos-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://linkedin.com/company/kerlix">
+    <img src="https://img.shields.io/badge/LinkedIn-Kerlix-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/kerlixos">
+    <img src="https://img.shields.io/badge/Telegram-@kerlixos-000000?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+</p>
+
+---
+
+### `$ whoami`
+
+**Kerlix** is an independent technical hub focused on how Linux, containers, and open-source security tools actually run in production.
+
+No surface-level theory — every repository here is built around reproducible, hardened setups you can audit and deploy.
+
+### What You'll Find Here
+- **Containers & Orchestration:** Hardened `docker-compose.yml` stacks, rootless setups, and Kubernetes security baselines (RBAC, NetworkPolicies).
+- **Self-Hosting:** Production-ready Nextcloud, reverse proxies, Redis/DB tuning, and automated backups.
+- **CI/CD & DevSecOps:** Secure GitLab pipelines, secret scanning, and container image hardening.
+- **CyberSec Tooling:** Practical breakdowns, scripts, and configs for open-source security tools.
+
+### Core Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-121318?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-121318?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-121318?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitLab-121318?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Nextcloud-121318?style=flat-square&logo=nextcloud&logoColor=0082C9" alt="Nextcloud" />
+  <img src="https://img.shields.io/badge/Nginx-121318?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Built for SysAdmins, DevOps engineers, SecOps teams, and self-hosters.</sub>
+</p>
