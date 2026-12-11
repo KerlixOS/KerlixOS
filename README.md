@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/X-@kerlixos-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://linkedin.com/company/kerlix">
-    <img src="https://img.shields.io/badge/LinkedIn-Kerlix-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Kerlix-000000?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMUgxM3Y2LjM3aDIuNzldLTMuNzRjMC0uNzcuNjItMS40IDEuMzktMS40YS44LjggMCAwIDEgLjggLjhhMS4zOSAxLjM5IDAgMCAxLTEuMzkgMS4zOWgtLjhoLjhsLS4wMSA0LjY3aDIuNzlNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YS4xMy4xMyAwIDAgMC0uMTMgMGExLjY4IDEuNjggMCAwIDAtMS41NSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OCAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN2gyLjc3eiIvPjwvc3ZnPg==&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://t.me/kerlixos">
     <img src="https://img.shields.io/badge/Telegram-@kerlixos-000000?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
