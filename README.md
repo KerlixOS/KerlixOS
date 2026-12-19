@@ -49,3 +49,14 @@ No surface-level theory — every repository here is built around reproducible, 
 <p align="center">
   <sub>Built for SysAdmins, DevOps engineers, SecOps teams, and self-hosters.</sub>
 </p>
+
+### 50-Second Production Hardening Stack
+
+Default configs are built for convenience, not production security. Watch the 4-layer **Kerlix** hardening walkthrough:
+
+https://github.com/user-attachments/assets/24ded657-8f3c-4c57-a6b6-e96b862906bc
+
+- **Docker:** [docker-hardening-baseline](https://github.com/KerlixOS/docker-hardening-baseline) — non-root (`101:101`), `--read-only`, `--cap-drop=ALL`, `--pids-limit`
+- **Linux Host:** [linux-hardening-baseline](https://github.com/KerlixOS/linux-hardening-baseline) — key-only SSH, `PermitRootLogin no`, default-deny UFW, Fail2ban
+- **Nginx Edge:** [nginx-hardening-baseline](https://github.com/KerlixOS/nginx-hardening-baseline) — `server_tokens off`, TLS 1.3 + HSTS, security headers, rate limiting
+- **Kubernetes:** [k8s-pod-security-baseline](https://github.com/KerlixOS/k8s-pod-security-baseline) — `runAsNonRoot`, `readOnlyRootFilesystem`, dropped capabilities, `RuntimeDefault` seccomp
